@@ -4,7 +4,7 @@ http://www.99ww1.com
 
 备用地址<br>
 
-http://www.99qq1.com
+http://www.99qq4.com
 
 99热论坛<br>
 
